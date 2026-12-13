@@ -257,7 +257,7 @@ Customer-Churn-Prediction/
 ├── Unsupervised_ML_Algos.ipynb
 ├── IsolationForest.ipynb
 ├── PySpark.ipynb
-│
+├── LICENSE
 └── README.md
 ```
 
@@ -317,10 +317,6 @@ Suggested exploration order:
 **Ajay Tiwari**
 
 Data Engineering, Management & Governance Associate | Accenture
-
-- [GitHub](https://github.com/AjayTiwari94)
-- [LinkedIn](https://www.linkedin.com/in/ajaytiwari94/)
-- [Portfolio](https://ajay-tiwari94-portfolio.vercel.app)
 
 ---
 
